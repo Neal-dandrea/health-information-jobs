@@ -115,7 +115,7 @@
 "name": "Candid Health"
 },
 "ashby:cedar": {
-"fails": 23,
+"fails": 24,
 "name": "Cedar"
 },
 "ashby:centerfield": {
@@ -2060,7 +2060,7 @@
 },
 "lever:jobgether": {
 "added": "2026-10-05",
-"fails": 0,
+"fails": 1,
 "from": "survey",
 "name": "Jobgether",
 "scope": "health"
@@ -2607,7 +2607,7 @@
 "name": "Duke Health"
 },
 "phenom:careers.templehealth.org/us/en": {
-"fails": 147,
+"fails": 148,
 "name": "Temple Health"
 },
 "phenom:careers.uabmedicine.org/us/en": {
@@ -2657,7 +2657,7 @@
 "name": "CommonSpirit Health"
 },
 "radancy:www.kaiserpermanentejobs.org": {
-"fails": 0,
+"fails": 1,
 "name": "Kaiser Permanente",
 "strict": true
 },
@@ -3018,7 +3018,7 @@
 "name": "Schneck Medical Center"
 },
 "workday:aah/wd5/External": {
-"fails": 55,
+"fails": 56,
 "name": "Advocate Health"
 },
 "workday:abbott/wd5/abbottcareers": {
@@ -3384,7 +3384,7 @@
 "scope": "health"
 },
 "workday:covenanthealth/wd12/CovenantHealthCareers": {
-"fails": 0,
+"fails": 1,
 "name": "Covenant Health"
 },
 "workday:coxhealth/wd5/CoxHealth_External": {
@@ -4025,7 +4025,7 @@
 "strict": true
 },
 "workday:osu/wd1/OSUCareers": {
-"fails": 0,
+"fails": 1,
 "name": "The Ohio State University",
 "strict": true
 },
