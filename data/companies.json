@@ -115,7 +115,7 @@
 "name": "Candid Health"
 },
 "ashby:cedar": {
-"fails": 22,
+"fails": 23,
 "name": "Cedar"
 },
 "ashby:centerfield": {
@@ -2607,7 +2607,7 @@
 "name": "Duke Health"
 },
 "phenom:careers.templehealth.org/us/en": {
-"fails": 146,
+"fails": 147,
 "name": "Temple Health"
 },
 "phenom:careers.uabmedicine.org/us/en": {
@@ -2657,7 +2657,7 @@
 "name": "CommonSpirit Health"
 },
 "radancy:www.kaiserpermanentejobs.org": {
-"fails": 1,
+"fails": 0,
 "name": "Kaiser Permanente",
 "strict": true
 },
@@ -3018,7 +3018,7 @@
 "name": "Schneck Medical Center"
 },
 "workday:aah/wd5/External": {
-"fails": 54,
+"fails": 55,
 "name": "Advocate Health"
 },
 "workday:abbott/wd5/abbottcareers": {
@@ -3234,7 +3234,7 @@
 "name": "Baptist Health"
 },
 "workday:bilh/wd1/External": {
-"fails": 1,
+"fails": 0,
 "name": "Beth Israel Lahey Health"
 },
 "workday:bmc/wd1/BMC": {
