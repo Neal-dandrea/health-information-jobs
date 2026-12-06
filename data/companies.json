@@ -68,6 +68,13 @@
 "fails": 0,
 "name": "Angle Health"
 },
+"ashby:answersnow": {
+"added": "2026-12-06",
+"fails": 0,
+"from": "survey",
+"name": "AnswersNow Inc",
+"scope": "health"
+},
 "ashby:ascertain": {
 "added": "2026-10-05",
 "fails": 0,
@@ -1124,6 +1131,13 @@
 "fails": 0,
 "name": "Komodo Health"
 },
+"greenhouse:kuraoncology": {
+"added": "2026-12-06",
+"fails": 0,
+"from": "survey",
+"name": "Kuraoncology",
+"scope": "health"
+},
 "greenhouse:lumahealth": {
 "fails": 0,
 "name": "Luma Health"
@@ -1235,6 +1249,13 @@
 "greenhouse:omadahealth": {
 "fails": 0,
 "name": "Omada Health"
+},
+"greenhouse:optimamedical": {
+"added": "2026-12-06",
+"fails": 0,
+"from": "survey",
+"name": "Optimamedical",
+"scope": "health"
 },
 "greenhouse:ora": {
 "added": "2026-10-05",
@@ -2072,6 +2093,13 @@
 "name": "Karius",
 "scope": "health"
 },
+"lever:lexeotx": {
+"added": "2026-12-06",
+"fails": 0,
+"from": "survey",
+"name": "Lexeo Therapeutics",
+"scope": "health"
+},
 "lever:lsa-hr": {
 "added": "2026-11-22",
 "fails": 0,
@@ -2704,6 +2732,13 @@
 "fails": 0,
 "from": "survey",
 "name": "Anton Paar",
+"scope": "health"
+},
+"smartrecruiters:BertoniSolutions": {
+"added": "2026-12-06",
+"fails": 0,
+"from": "survey",
+"name": "Bertoni Solutions",
 "scope": "health"
 },
 "smartrecruiters:Boulanger": {
