@@ -174,6 +174,13 @@
 "name": "Conduit Health",
 "scope": "health"
 },
+"ashby:counsel": {
+"added": "2026-12-07",
+"fails": 0,
+"from": "survey",
+"name": "Counsel Health",
+"scope": "health"
+},
 "ashby:felix": {
 "added": "2026-10-26",
 "fails": 0,
@@ -1336,6 +1343,13 @@
 "name": "Pfm",
 "scope": "health"
 },
+"greenhouse:powerdigitalmarketing": {
+"added": "2026-12-07",
+"fails": 0,
+"from": "survey",
+"name": "Power Digital",
+"scope": "health"
+},
 "greenhouse:praxisprecisionmedicines": {
 "added": "2026-10-05",
 "fails": 0,
@@ -2107,6 +2121,13 @@
 "name": "Lsa Hr",
 "scope": "health"
 },
+"lever:lunaphysicaltherapy": {
+"added": "2026-12-07",
+"fails": 0,
+"from": "survey",
+"name": "Luna Physical Therapy",
+"scope": "health"
+},
 "lever:lyrahealth": {
 "fails": 0,
 "name": "Lyra Health"
@@ -2157,6 +2178,13 @@
 "lever:porter": {
 "fails": 0,
 "name": "Porter"
+},
+"lever:ppfa": {
+"added": "2026-12-07",
+"fails": 0,
+"from": "survey",
+"name": "Planned Parenthood Federation of America",
+"scope": "health"
 },
 "lever:ppmi": {
 "added": "2026-10-05",
@@ -2231,6 +2259,13 @@
 "lever:verifiable": {
 "fails": 0,
 "name": "Verifiable"
+},
+"lever:vida": {
+"added": "2026-12-07",
+"fails": 0,
+"from": "survey",
+"name": "Vida Health",
+"scope": "health"
 },
 "lever:wepclinical": {
 "added": "2026-10-05",
@@ -2327,6 +2362,13 @@
 "fails": 0,
 "from": "survey",
 "name": "Guthrie Careers",
+"scope": "health"
+},
+"oracle:eluq.fa.us2.oraclecloud.com/CX_1": {
+"added": "2026-12-07",
+"fails": 0,
+"from": "survey",
+"name": "The Kroger Co.",
 "scope": "health"
 },
 "oracle:eluq.fa.us2.oraclecloud.com/CX_2001": {
@@ -2803,6 +2845,13 @@
 "fails": 0,
 "from": "survey",
 "name": "Smcp",
+"scope": "health"
+},
+"smartrecruiters:SaludFamilyHealthCenters": {
+"added": "2026-12-07",
+"fails": 0,
+"from": "survey",
+"name": "Salud Family Health",
 "scope": "health"
 },
 "smartrecruiters:Sutherland": {
