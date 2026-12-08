@@ -2861,6 +2861,13 @@
 "name": "Sutherland",
 "scope": "health"
 },
+"smartrecruiters:SyngentaGroup": {
+"added": "2026-12-08",
+"fails": 0,
+"from": "survey",
+"name": "Syngenta Group",
+"scope": "health"
+},
 "smartrecruiters:Vetoquinol": {
 "added": "2026-10-05",
 "fails": 0,
