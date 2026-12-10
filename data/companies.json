@@ -2420,6 +2420,13 @@
 "fails": 0,
 "name": "Northwell Health"
 },
+"oracle:epyz.fa.us2.oraclecloud.com/CX_1": {
+"added": "2026-12-09",
+"fails": 0,
+"from": "survey",
+"name": "NemoursCareerSite",
+"scope": "health"
+},
 "oracle:eqtm.fa.us2.oraclecloud.com/cx_3001": {
 "added": "2026-10-05",
 "fails": 0,
@@ -3072,6 +3079,13 @@
 },
 "ukg:recruiting.ultipro.com/NEW1028NDBH/0ef86aac-4b07-4f64-be80-2cccdb63cf41": {
 "added": "2026-10-07",
+"fails": 0,
+"from": "survey",
+"name": "Recruiting.Ultipro.Com",
+"scope": "health"
+},
+"ukg:recruiting.ultipro.com/OBH1000OBHG/434f99b5-885e-4000-86de-54a3292c6c1d": {
+"added": "2026-12-09",
 "fails": 0,
 "from": "survey",
 "name": "Recruiting.Ultipro.Com",
