@@ -140,6 +140,13 @@
 "fails": 0,
 "name": "CertifyOS"
 },
+"ashby:chambercardio": {
+"added": "2026-12-11",
+"fails": 0,
+"from": "survey",
+"name": "Chamber Cardio",
+"scope": "health"
+},
 "ashby:chartis": {
 "fails": 0,
 "name": "The Chartis Group",
@@ -873,6 +880,13 @@
 "fails": 0,
 "from": "survey",
 "name": "Counterpart Health",
+"scope": "health"
+},
+"greenhouse:crisprecruit": {
+"added": "2026-12-11",
+"fails": 0,
+"from": "survey",
+"name": "Crisp Recruit",
 "scope": "health"
 },
 "greenhouse:crowellmoring": {
@@ -2056,6 +2070,13 @@
 "lever:h1": {
 "fails": 0,
 "name": "H1"
+},
+"lever:hawthorne-health": {
+"added": "2026-12-11",
+"fails": 0,
+"from": "survey",
+"name": "Hawthorne Health",
+"scope": "health"
 },
 "lever:heartbeathealth": {
 "added": "2026-10-07",
