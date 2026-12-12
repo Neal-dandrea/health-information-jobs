@@ -958,6 +958,13 @@
 "name": "EPIC Insurance Brokers & Consultants",
 "scope": "health"
 },
+"greenhouse:effectiveschoolsolutions": {
+"added": "2026-12-12",
+"fails": 0,
+"from": "survey",
+"name": "Effective School Solutions",
+"scope": "health"
+},
 "greenhouse:elationhealth": {
 "added": "2026-11-14",
 "fails": 0,
@@ -1054,6 +1061,13 @@
 "greenhouse:healthverity": {
 "fails": 0,
 "name": "HealthVerity"
+},
+"greenhouse:hellobackpack": {
+"added": "2026-12-12",
+"fails": 0,
+"from": "survey",
+"name": "Backpack Healthcare",
+"scope": "health"
 },
 "greenhouse:honor": {
 "fails": 0,
