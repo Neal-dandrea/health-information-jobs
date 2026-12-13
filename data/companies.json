@@ -1468,6 +1468,13 @@
 "fails": 0,
 "name": "SmithRx"
 },
+"greenhouse:stratacareers": {
+"added": "2026-12-13",
+"fails": 0,
+"from": "survey",
+"name": "Strata Decision Technology",
+"scope": "health"
+},
 "greenhouse:strivehealth": {
 "fails": 0,
 "name": "Strive Health"
