@@ -1874,6 +1874,13 @@
 "name": "Western & Southern Financial Group",
 "strict": true
 },
+"icims:corporatecareers-aus": {
+"added": "2026-12-16",
+"fails": 0,
+"from": "survey",
+"name": "Allied Universal",
+"scope": "health"
+},
 "icims:ehccareers-emory": {
 "fails": 0,
 "name": "Emory Healthcare"
@@ -3766,6 +3773,13 @@
 "workday:gohealthuc/wd12/External": {
 "fails": 0,
 "name": "GoHealth Urgent Care"
+},
+"workday:gohealthuc/wd12/external": {
+"added": "2026-12-16",
+"fails": 0,
+"from": "survey",
+"name": "GoHealth Urgent Care",
+"scope": "health"
 },
 "workday:guardianlife/wd5/guardian-life-careers": {
 "added": "2026-10-05",
