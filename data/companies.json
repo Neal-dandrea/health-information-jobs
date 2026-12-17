@@ -1482,6 +1482,13 @@
 "fails": 0,
 "name": "SmithRx"
 },
+"greenhouse:solutions": {
+"added": "2026-12-17",
+"fails": 0,
+"from": "survey",
+"name": "Solutions",
+"scope": "health"
+},
 "greenhouse:stratacareers": {
 "added": "2026-12-13",
 "fails": 0,
