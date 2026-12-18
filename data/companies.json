@@ -351,6 +351,13 @@
 "name": "Mira Mace",
 "scope": "health"
 },
+"ashby:multiplymii": {
+"added": "2026-12-18",
+"fails": 0,
+"from": "survey",
+"name": "Multiplymii",
+"scope": "health"
+},
 "ashby:nabihealth": {
 "added": "2026-10-05",
 "fails": 0,
@@ -2659,6 +2666,13 @@
 "name": "Cherokee Federal",
 "scope": "health"
 },
+"oracle:ibtcjb.fa.ocs.oraclecloud.com/careers": {
+"added": "2026-12-18",
+"fails": 0,
+"from": "survey",
+"name": "Cherokee Federal",
+"scope": "health"
+},
 "oracle:ibwsjb.fa.ocs.oraclecloud.com/CX_1": {
 "added": "2026-11-12",
 "fails": 0,
@@ -2950,6 +2964,13 @@
 "fails": 0,
 "from": "survey",
 "name": "Syngenta Group",
+"scope": "health"
+},
+"smartrecruiters:Tomra": {
+"added": "2026-12-18",
+"fails": 0,
+"from": "survey",
+"name": "Tomra",
 "scope": "health"
 },
 "smartrecruiters:Vetoquinol": {
