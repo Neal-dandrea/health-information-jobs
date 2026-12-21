@@ -1413,6 +1413,13 @@
 "name": "Prenuvo",
 "scope": "health"
 },
+"greenhouse:privatehealthmanagement": {
+"added": "2026-12-21",
+"fails": 0,
+"from": "survey",
+"name": "Private Health Management",
+"scope": "health"
+},
 "greenhouse:prolificacademicltd": {
 "added": "2026-10-29",
 "fails": 0,
@@ -4546,6 +4553,13 @@
 "fails": 5,
 "from": "survey",
 "name": "Silver Cross",
+"scope": "health"
+},
+"workday:snhu/wd503/External_Career_Site": {
+"added": "2026-12-21",
+"fails": 0,
+"from": "survey",
+"name": "Southern New Hampshire University",
 "scope": "health"
 },
 "workday:solutionhealth/wd1/Careers": {
