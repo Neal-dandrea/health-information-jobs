@@ -2959,6 +2959,13 @@
 "name": "Salud Family Health",
 "scope": "health"
 },
+"smartrecruiters:StanfordMedicineChildrensHealth": {
+"added": "2026-12-22",
+"fails": 0,
+"from": "survey",
+"name": "Stanford Medicine Children's Health",
+"scope": "health"
+},
 "smartrecruiters:Sutherland": {
 "added": "2026-10-05",
 "fails": 0,
@@ -4057,6 +4064,13 @@
 "fails": 9,
 "from": "survey",
 "name": "Mckesson",
+"scope": "health"
+},
+"workday:mcw/wd503/ExternalCareers": {
+"added": "2026-12-22",
+"fails": 0,
+"from": "survey",
+"name": "Medical College of Wisconsin",
 "scope": "health"
 },
 "workday:medimpact/wd5/MedImpact": {
