@@ -3012,6 +3012,13 @@
 "name": "Energypool",
 "scope": "health"
 },
+"smartrecruiters:equus": {
+"added": "2026-12-23",
+"fails": 0,
+"from": "survey",
+"name": "Equus",
+"scope": "health"
+},
 "smartrecruiters:greencrosspetwellnesscompany": {
 "added": "2026-11-14",
 "fails": 0,
@@ -4027,6 +4034,13 @@
 "fails": 2,
 "name": "Univera Healthcare"
 },
+"workday:lucyrx/wd503/LucyRX": {
+"added": "2026-12-23",
+"fails": 0,
+"from": "survey",
+"name": "Lucyrx",
+"scope": "health"
+},
 "workday:lumeris/wd1/LC": {
 "fails": 4,
 "name": "Lumeris"
@@ -4231,6 +4245,13 @@
 "workday:ochsner/wd1/Ochsner": {
 "fails": 45,
 "name": "Ochsner Health"
+},
+"workday:ochsner/wd1/ochsner": {
+"added": "2026-12-23",
+"fails": 0,
+"from": "survey",
+"name": "Ochsner Health",
+"scope": "health"
 },
 "workday:ohiohealth/wd5/OhioHealthJobs": {
 "fails": 45,
