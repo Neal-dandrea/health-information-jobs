@@ -188,6 +188,13 @@
 "name": "Counsel Health",
 "scope": "health"
 },
+"ashby:evvy": {
+"added": "2026-12-25",
+"fails": 0,
+"from": "survey",
+"name": "Evvy",
+"scope": "health"
+},
 "ashby:felix": {
 "added": "2026-10-26",
 "fails": 0,
@@ -1583,6 +1590,13 @@
 "fails": 0,
 "name": "UASI"
 },
+"greenhouse:ultragenyxpharmaceutical": {
+"added": "2026-12-25",
+"fails": 0,
+"from": "survey",
+"name": "Ultragenyxpharmaceutical",
+"scope": "health"
+},
 "greenhouse:umojabiopharma": {
 "added": "2026-10-08",
 "fails": 0,
@@ -2425,6 +2439,13 @@
 "fails": 0,
 "name": "VITAS Healthcare"
 },
+"oracle:ekcm.fa.us6.oraclecloud.com/CX": {
+"added": "2026-12-25",
+"fails": 0,
+"from": "survey",
+"name": "Ekcm",
+"scope": "health"
+},
 "oracle:ekgn.fa.us6.oraclecloud.com/CX_1": {
 "added": "2026-10-05",
 "fails": 0,
@@ -3072,6 +3093,13 @@
 "fails": 0,
 "name": "Sutherland",
 "strict": true
+},
+"smartrecruiters:tidepool": {
+"added": "2026-12-25",
+"fails": 0,
+"from": "survey",
+"name": "Tidepool",
+"scope": "health"
 },
 "smartrecruiters:viviohealth": {
 "added": "2026-10-12",
