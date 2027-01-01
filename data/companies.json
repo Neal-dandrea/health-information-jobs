@@ -2365,6 +2365,13 @@
 "name": "Vida Health",
 "scope": "health"
 },
+"lever:weekdayworks": {
+"added": "2027-01-01",
+"fails": 0,
+"from": "survey",
+"name": "Weekday",
+"scope": "health"
+},
 "lever:wepclinical": {
 "added": "2026-10-05",
 "fails": 0,
